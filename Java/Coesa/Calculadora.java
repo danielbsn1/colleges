@@ -19,6 +19,7 @@ public class Calculadora { // Exemplo de coesão: cada método tem uma única re
 
     // Retorna a divisão de dois inteiros como double; (double) converte o resultado para evitar divisão inteira
     public double dividir(int a, int b) {
+        if (b == 0) throw new IllegalArgumentException("Divisão por zero não é permitida."); // Lança exceção se o divisor for zero
         return (double) a / b;
     }
 }
